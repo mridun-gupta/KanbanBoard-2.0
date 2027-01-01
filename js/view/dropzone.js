@@ -1,4 +1,4 @@
-import KanbanAPI from "../api/kanbanAPI.js";
+import KanbanAPI from "../api/KanbanAPI.js";
 
 export default class DropZone {
     static createDropZone() {

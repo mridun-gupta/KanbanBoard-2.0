@@ -1,5 +1,5 @@
-import KanbanAPI from "../api/kanbanAPI.js";
-import DropZone from "./dropZone.js";
+import KanbanAPI from "../api/KanbanAPI.js";
+import DropZone from "./dropzone.js";
 import Item from "./item.js";
 
 export default class Column {

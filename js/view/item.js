@@ -1,5 +1,5 @@
 import DropZone from "./dropzone.js";
-import KanbanAPI from "../api/kanbanAPI.js";
+import KanbanAPI from "../api/KanbanAPI.js";
 
 export default class Item {
     constructor(id, content) {
